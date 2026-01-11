@@ -1,30 +1,96 @@
-# Sales Performance Dashboard
+📊 Sales Performance Analytics Dashboard
 
-*Automatically synced with your [v0.app](https://v0.app) deployments*
+(Power BI × Next.js × Vercel UI)
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/2024073034-3718s-projects/v0-sales-performance-dashboard)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.app-black?style=for-the-badge)](https://v0.app/chat/vTJL0QtMPAx)
+🔗 Live App:
+👉 https://v0-sales-performance-dashboard-ochre.vercel.app
 
-## Overview
+🧠 Overview
 
-This repository will stay in sync with your deployed chats on [v0.app](https://v0.app).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.app](https://v0.app).
+This project is a modern Sales Performance Analytics Dashboard that combines Power BI embedded reports with a custom-built Next.js UI layer.
 
-## Deployment
+The goal is to demonstrate:
 
-Your project is live at:
+How enterprise BI dashboards can be enhanced with a product-grade web UI
 
-**[https://vercel.com/2024073034-3718s-projects/v0-sales-performance-dashboard](https://vercel.com/2024073034-3718s-projects/v0-sales-performance-dashboard)**
+How KPIs can drive contextual navigation and insight discovery
 
-## Build your app
+How Power BI can be positioned as a data engine, not just a standalone report
 
-Continue building your app on:
+🚀 Key Features
+✅ Executive KPI Strip (Interactive)
 
-**[https://v0.app/chat/vTJL0QtMPAx](https://v0.app/chat/vTJL0QtMPAx)**
+Total Revenue, Orders, AOV, Active Cities, Growth Rate
 
-## How It Works
+KPI cards are clickable
 
-1. Create and modify your project using [v0.app](https://v0.app)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+Clicking a KPI:
+
+Smooth-scrolls to the relevant section
+
+Temporarily highlights the insight section (SaaS-style focus animation)
+
+✅ Power BI Embed with UX Enhancements
+
+Custom loading state while report loads
+
+Graceful failure-safe UI
+
+Forced Summary page as primary landing view
+
+Responsive height handling for desktop & mobile
+
+✅ Insight-Driven Layout
+
+Executive Summary as the single source of truth
+
+Deep-dive sections for:
+
+Geographic Insights
+
+Store & City Operations
+
+Store Type Analysis
+
+Payment Behavior
+
+Clear narrative flow:
+Summary → Insight → Deep Dive
+
+✅ Production-Ready UI
+
+Tailwind CSS + design tokens
+
+Clean typography & spacing
+
+Sticky KPI strip (desktop-friendly)
+
+Mobile-first responsiveness
+
+🧩 Tech Stack
+Layer	Technology
+Frontend	Next.js (App Router)
+Styling	Tailwind CSS
+Icons	lucide-react
+BI Engine	Microsoft Power BI
+Hosting	Vercel
+Version Control	GitHub
+🏗️ Project Structure
+app/
+ ├─ page.tsx
+ ├─ layout.tsx
+ └─ globals.css
+
+components/
+ ├─ kpi-strip.tsx
+ ├─ insights-section.tsx
+ ├─ geographic-insights.tsx
+ ├─ operational-performance.tsx
+ ├─ power-bi-embed.tsx
+ └─ ui/
+
+lib/
+ └─ utils.ts
+
+public/
+ └─ assets
