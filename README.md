@@ -94,3 +94,46 @@ lib/
 
 public/
  └─ assets
+🎯 Why This Project Stands Out
+
+✔ Not just a Power BI report
+✔ Demonstrates product thinking, not only analytics
+✔ Shows real-world BI + Web App integration
+✔ Recruiter-ready & portfolio-friendly
+✔ Scalable pattern for enterprise dashboards
+
+📸 Preview
+
+Live preview available here:
+👉 https://v0-sales-performance-dashboard-ochre.vercel.app
+
+👨‍💻 Author
+
+Paravej Alam
+Data Analyst | BI Developer | Analytics Enthusiast
+
+Power BI
+
+SQL
+
+Python
+
+Analytics Engineering
+
+Dashboard UX Design
+
+📌 Notes
+
+This project uses sample / mock data for demonstration.
+
+Power BI reports are embedded for UI & UX showcase purposes.
+
+Architecture is designed to scale for real production datasets.
+
+⭐ If You Like This Project
+
+Give the repo a ⭐
+
+Fork it for your own BI + Web experiments
+
+Use it as a reference architecture for modern analytics apps
